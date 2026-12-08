@@ -78,6 +78,22 @@ Optional integrations are configured by the operator in the deployment environme
 
 ![奶蛙参考图 666.jpg](assets/milkfrog/666.jpg)
 
+## 持续命令会话：TMUX 与手机语音输入
+
+除网页工作台外，运维人员也可以通过 SSH 在 Linux 服务器的 TMUX 会话里持续执行命令或与命令行助手交互。手机 SSH 客户端断开网络后，TMUX 会话仍留在服务器上；稍后重新连接并进入同一会话，就能继续查看输出和输入后续指令。
+
+```sh
+# 首次创建一个命名会话
+tmux new -s h3studio
+
+# SSH 重新连接后，继续进入原会话
+tmux attach -t h3studio
+
+# 离开会话但让会话和其中的程序继续运行：按 Ctrl-b，再按 d
+```
+
+手机端可以用 SSH 客户端连接服务器，在终端里继续发命令；需要语音输入时，可使用手机键盘自带的语音听写，把说出的指令转成文字发送。TMUX 提供的是终端会话保持能力，SSH 账号权限、命令行助手及其模型连接需要在服务器上另行配置；这不是 H3 Studio 网页内置的语音控制。TMUX 会话能跨 SSH 断线保持，但服务器重启后需要重新启动会话和任务。
+
 No open-source license has been selected for this repository yet.
 
 ## 系统如何工作

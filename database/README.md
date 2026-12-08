@@ -1,0 +1,1 @@
+`schema.sql` is a structure-only database export from the running system, retargeted to the generic `h3studio_demo` database name. It contains no production data rows, account hashes, workflow/task content, user activity, local path values, or auto-increment counters.

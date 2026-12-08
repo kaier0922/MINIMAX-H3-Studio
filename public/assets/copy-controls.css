@@ -1,0 +1,75 @@
+/* Mobile-friendly text selection and copy controls for task details. */
+.detail-selectable,
+.detail-cell small,
+.detail-cell b,
+.detail-block pre,
+.detail-block p,
+.path-box code {
+  -webkit-user-select: text;
+  user-select: text;
+  -webkit-touch-callout: default;
+  touch-action: pan-y;
+}
+
+.detail-copy-toolbar,
+.detail-cell-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.detail-copy-toolbar {
+  margin: 8px 0;
+}
+
+.detail-cell-tools {
+  margin-top: 8px;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.detail-copy-button {
+  min-height: 36px;
+  padding: 7px 12px;
+  border: 1px solid #426453;
+  border-radius: 7px;
+  background: #1b3028;
+  color: #bde4cc;
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.detail-copy-button:hover,
+.detail-copy-button:focus-visible {
+  border-color: #8dc9a4;
+  background: #244235;
+  outline: 2px solid #8dc9a455;
+  outline-offset: 1px;
+}
+
+@media (max-width: 520px) {
+  .detail-copy-toolbar {
+    gap: 7px;
+    margin: 9px 0;
+  }
+
+  .detail-copy-button {
+    min-height: 42px;
+    padding: 9px 13px;
+    font-size: 12px;
+  }
+
+  .detail-cell-tools .detail-copy-button {
+    min-width: 68px;
+  }
+
+  .detail-block pre {
+    -webkit-overflow-scrolling: touch;
+  }
+}

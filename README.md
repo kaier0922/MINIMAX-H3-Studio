@@ -90,6 +90,10 @@ Optional integrations are configured by the operator in the deployment environme
 
 06 左右倒卷肱的本地生成 MP4 样片：[在线播放或下载](assets/milkfrog/yang24-06-repulse-monkey-revision03.mp4)。
 
+### Drunken Master 视频播放器
+
+[▶ 在 MilkFrogs 展示页直接播放《Kung Fu Milk Frog: Drunken Master》](https://www.milkfrogs.com/showcase/drunken-master/) · [下载 GitHub MP4](assets/milkfrog/KungFuMilkFrog_DrunkenMaster_20261207.mp4)
+
 ## 持续命令会话：TMUX 与手机语音输入
 
 除网页工作台外，运维人员也可以通过 SSH 在 Linux 服务器的 TMUX 会话里持续执行命令或与命令行助手交互。手机 SSH 客户端断开网络后，TMUX 会话仍留在服务器上；稍后重新连接并进入同一会话，就能继续查看输出和输入后续指令。

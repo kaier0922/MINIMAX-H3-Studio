@@ -1,6 +1,10 @@
 # H3 Studio
 
 A PHP and MySQL control panel for local AI media workflows. It manages administrator access, workflow templates, task submission and history, media uploads, download pages, voice/post-processing jobs, and a configurable ComfyUI connection.
+> **本地模型，一句话开拍，手机随时跟进。** 本项目展示的图片和视频均由运行在 Linux 服务器上的本地 AI 模型生成或处理；手机可以随时提交指令、查看进度并调整任务，半夜也能继续跟进，全程不需要 Windows 参与。上传自己拥有或获授权的场景素材后，可通过已配置的兼容本地工作流尝试更换主角或换脸；实际效果取决于本机模型和工作流。
+>
+> 欢迎大家下载展示站上的作品，后续会持续更新更多新鲜有趣的内容。展示服务器位于美国西海岸，访问和下载速度可能一般。
+
 
 ## Privacy of this release
 
@@ -74,15 +78,17 @@ Optional integrations are configured by the operator in the deployment environme
 
 ![奶蛙参考图 555.png](assets/milkfrog/555.png)
 
-### 666.jpg
-
-![奶蛙参考图 666.jpg](assets/milkfrog/666.jpg)
-
 ## 手机端成果页示例
 
 下面的手机截图展示了在浏览器中查看已生成奶蛙样片的方式。
 
 ![手机浏览器中的 H3 Studio 成果页](assets/milkfrog/15678.jpg)
+
+## 奶蛙杨式 24 式展示
+
+24 式 GIF 动作图库已整理在[独立图库页](assets/milkfrog/yang24/README.md)。GIF 也已发布在 [MilkFrogs 展示站](https://www.milkfrogs.com/index.php?page=library&type=gif&lang=en)，这里不重复上传到展示站。
+
+06 左右倒卷肱的本地生成 MP4 样片：[在线播放或下载](assets/milkfrog/yang24-06-repulse-monkey-revision03.mp4)。
 
 ## 持续命令会话：TMUX 与手机语音输入
 

@@ -1,7 +1,7 @@
 # H3 Studio
 
 A PHP and MySQL control panel for local AI media workflows. It manages administrator access, workflow templates, task submission and history, media uploads, download pages, voice/post-processing jobs, and a configurable ComfyUI connection.
-> **本地模型，一句话开拍，手机随时跟进。** 本项目展示的图片和视频均由运行在 Linux 服务器上的本地 AI 模型生成或处理；手机可以随时提交指令、查看进度并调整任务，半夜也能继续跟进，全程不需要 Windows 参与。上传自己拥有或获授权的场景素材后，可通过已配置的兼容本地工作流尝试更换主角或换脸；实际效果取决于本机模型和工作流。
+> **本地模型，一句话开拍，手机随时跟进。** 本项目展示的图片和视频均由运行在 Linux 服务器上的本地 AI 模型生成或处理；手机可以随时提交指令、查看进度并调整任务，半夜也能继续跟进，全程不需要 Windows 参与。上传自己拥有或获授权的场景素材后，可通过已配置的兼容本地工作流尝试根据提示词调整或替换主角；实际效果取决于本机模型和工作流。
 >
 > 欢迎大家下载展示站上的作品，后续会持续更新更多新鲜有趣的内容。展示服务器位于美国西海岸，访问和下载速度可能一般。
 
